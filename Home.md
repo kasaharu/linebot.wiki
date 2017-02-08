@@ -3,3 +3,5 @@
     * (東京都の)天気を取得するのに使用
 * [Annict API](https://annict.wikihub.io/wiki)
     * Annict から(今期の)アニメ情報を取得するのに使用
+* [はてなキーワード API](http://developer.hatena.ne.jp/ja/documents/keyword/apis/rest)
+    * 「〜とは」というキーワードに反応して検索結果を取得するのに使用
